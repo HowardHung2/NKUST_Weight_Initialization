@@ -1,0 +1,8 @@
+/data/
+/.venv/
+/.uv-cache/
+/.uv-python/
+/.torch-cache/
+/results/
+__pycache__/
+*.pyc
