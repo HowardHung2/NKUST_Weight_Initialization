@@ -1,0 +1,4 @@
+﻿dataset,n_classes,n_images,min_per_class,max_per_class,n_train,n_val,split_matches_raw,image_sizes,file_types
+ucmerced,21,2100,100,100,1680,420,True,256x256: 2056; 247x247: 9; 253x256: 6; 256x251: 5; 255x256: 4; 256x253: 3; 254x256: 3; 252x256: 2; 250x256: 2; 256x254: 2; 256x249: 2; 256x255: 1; 257x257: 1; 249x256: 1; 256x247: 1; 242x256: 1; 247x256: 1,.tif: 2100
+aid,30,10000,220,420,8000,2000,True,600x600: 10000,.jpg: 10000
+pattern,38,30400,800,800,24320,6080,True,256x256: 30400,.jpg: 30400
