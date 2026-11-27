@@ -31,7 +31,7 @@ class RemoteSensingDataset():
             self.download_path = base_download_path
             self.zip_file = 'AID.zip'
             self.unzip_path = base_images_folder_path
-            self.images_folder_path = os.path.join(base_images_folder_path, 'AID')
+            self.images_folder_path = os.path.join(base_images_folder_path, 'AID/data')
             self.splitted_data_path = os.path.join(base_splitted_data_path, dataset_name)
             self.gdrive = False
         elif dataset_name == 'ksa':
@@ -49,7 +49,7 @@ class RemoteSensingDataset():
             self.download_path = base_download_path
             self.zip_file = 'PatternNet.zip'
             self.unzip_path = base_images_folder_path
-            self.images_folder_path = os.path.join(base_images_folder_path, 'PatternNet')
+            self.images_folder_path = os.path.join(base_images_folder_path, 'PatternNet/PatternNet/images')
             self.splitted_data_path = os.path.join(base_splitted_data_path, dataset_name)
             self.gdrive = True
         elif dataset_name == 'satellite':
@@ -71,9 +71,9 @@ class RemoteSensingDataset():
             self.splitted_data_path = os.path.join(base_splitted_data_path, dataset_name)
             self.gdrive = False
         
-        self.dataloaders, self.dataset_sizes, self.classes = self._get_data(batch_size, printing)
+        self.dataloaders, self.dataset_sizes, self.classes = self._get_data(batch_size, image_size, printing)
 
-    def _get_data(self, batch_size, printing):
+    def _get_data(self, batch_size, image_size, printing):
         # chack for data availability
         if not os.path.exists(os.path.join(self.splitted_data_path, 'train')):
             self._split()
